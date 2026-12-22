@@ -836,7 +836,7 @@ const TablePageInnerContent = withLocale(
     ) : null;
 
     const tableMain = (
-      <StickyScroller ref={tableContentRef} enabled={horizontalScroller && renderType === 'Table' && !isCardModeActive} getPortalContainer={getScrollContainer} className={style['table-content']}>
+      <StickyScroller ref={tableContentRef} enabled={horizontalScroller && renderType === 'Table' && !isCardModeActive && !isMobileRenderActive} getPortalContainer={getScrollContainer} className={style['table-content']}>
         {showOuterTab ? <TablePageTabs filterValue={filterValue} onFilterChange={handleFilterChange} tab={tab} tabProps={tabProps} className={style['table-page-tabs-outer']} isMobileRender={isMobileRenderActive} /> : null}
         {wrapWithToolbar ? (
           <div

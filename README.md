@@ -4458,7 +4458,7 @@ render(<BaseExample />);
 | scrollTopInset | number \| string | - | 滚动容器顶部占位高度（如固定导航高度），用于吸顶表头 `top` 偏移、`scroll-margin-top` 与翻页滚回；支持 `56` / `'56px'` |
 | getScrollContainer | function | - | 页面级滚动容器；用于吸顶表头 `getContainer`、浮动横向滚动条定位与翻页滚回 |
 | renderType | `'Table'` \| `'TableView'` | `'Table'` | 表格渲染类型 |
-| horizontalScroller | boolean | `true` | 是否启用底部浮动横向滚动条（仅 `renderType="Table"` 且表格存在横向滚动时生效） |
+| horizontalScroller | boolean | `true` | 是否启用底部浮动横向滚动条（仅桌面端 `renderType="Table"` 且表格存在横向滚动时生效；移动端渲染与卡片模式下不显示） |
 | summary | function | - | 总结栏，回调参数包含 `data`、`requestParams`、`refresh`、`reload` 等 fetch 上下文 |
 | columnRenderProps | object | `{}` | 列渲染扩展属性，会合并进列 `render` 的 context |
 | filter | object | - | 顶部筛选器配置，基于 `@kne/react-filter` 的 `FilterLines`，见下方 |
